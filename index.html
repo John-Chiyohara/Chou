@@ -10,7 +10,7 @@
     <meta property="og:title" content="千代原研究室（張研究室）- Computer Vision and Image Processing">
     <meta property="og:description" content="神奈川大学 情報学部 計算機科学科 千代原研究室。コンピュータビジョンと視覚智能で、高齢社会の照護と人間の視覚活動を支援します。">
     <meta property="og:url" content="https://john-chiyohara.github.io/Chou/">
-    <meta property="og:image" content="./images/header-bg.jpg">
+    <meta property="og:image" content="images/header-bg.jpg">
     <style>
         :root {
             --primary-color: #2c3e50;
@@ -35,7 +35,7 @@
 
         /* 网页头部 */
         header {
-            background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.85)), url('./images/header-bg.jpg') center/cover;
+            background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.85)), url('images/header-bg.jpg') center/cover;
             color: white; text-align: center; padding: 4rem 1rem; position: relative;
             animation: fadeInUp 1s ease-out;
         }
@@ -120,6 +120,17 @@
         .footer-content { display: flex; justify-content: center; align-items: center; gap: 20px;}
         .footer-content img { width: 60px; height: 60px; border-radius: 50%; border: 2px solid white; object-fit: cover;}
         footer { background-color: var(--primary-color); color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+    
+        /* リンク集（研究資料コレクション） */
+        .link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin-top: 1.2rem; }
+        .link-cat { background: #f9fbfb; border: 1px solid #e3eaea; border-radius: 10px; padding: 1.1rem 1.2rem; }
+        .link-cat h3 { color: var(--primary-color); margin: 0 0 0.6rem; font-size: 1.05rem; border-bottom: 2px solid var(--secondary-color); padding-bottom: 0.35rem; }
+        .link-cat ul { margin: 0; padding-left: 1.1rem; }
+        .link-cat li { margin: 0.35rem 0; }
+        .link-cat a { color: var(--primary-color); text-decoration: none; }
+        .link-cat a:hover { color: var(--secondary-color); text-decoration: underline; }
+        .link-slot { color: #888; font-size: 0.92rem; }
+        .link-note { color: #666; font-size: 0.88rem; }
     </style>
 </head>
 <body class="ja">
@@ -147,6 +158,7 @@
         <a href="#publications"><span class="ja">代表論文</span><span class="zh">代表论文</span></a>
         <a href="#education"><span class="ja">授業関係</span><span class="zh">课程相关</span></a>
         <a href="#faq"><span class="ja">Q&A</span><span class="zh">Q&A</span></a>
+        <a href="#links"><span class="ja">研究リンク集</span><span class="zh">研究资料集</span></a>
     </nav>
 
     <div class="container">
@@ -242,7 +254,7 @@
                 </div>
 
                 <div class="research-card">
-                    <img src="./images/eye-tracking.jpg" alt="Eye Tracking">
+                    <img src="images/eye-tracking.jpg" alt="Eye Tracking">
                     <div class="card-content">
                         <h3><span class="ja">視覚心理実験系</span><span class="zh">视觉心理实验系</span></h3>
                         <p><span class="ja">中心窩両眼能動システムの注視点シフト、視線運動を用いた個人認証の研究。</span><span class="zh">中心窝双眼主动系统的注视点转移、利用视线运动进行个人认证等。</span></p>
@@ -250,7 +262,7 @@
                 </div>
 
                 <div class="research-card">
-                    <img src="./images/medical-brain.jpg" alt="Medical Image">
+                    <img src="images/medical-brain.jpg" alt="Medical Image">
                     <div class="card-content">
                         <h3><span class="ja">医療画像処理系</span><span class="zh">医疗图像处理系</span></h3>
                         <p><span class="ja">脳組織のセグメンテーション、医用画像の高速な３次元再構成など。</span><span class="zh">脑组织分割、医学图像的高速3D重建与脑血管追踪。</span></p>
@@ -258,7 +270,7 @@
                 </div>
 
                 <div class="research-card">
-                    <img src="./images/robot-dog.jpg" alt="Robot Dog">
+                    <img src="images/robot-dog.jpg" alt="Robot Dog">
                     <div class="card-content">
                         <h3><span class="ja">ロボティクス応用 (Robot Dog)</span><span class="zh">智能机器狗应用</span></h3>
                         <p><span class="ja">Intel RealSense や LiDAR により“賢く”なり、熊の追い払いや畑の見張りを支援。</span><span class="zh">搭载多重传感器，应用于农田智能监控、驱赶熊类以及辅助猎人追踪。</span></p>
@@ -266,7 +278,7 @@
                 </div>
 
                 <div class="research-card">
-                    <img src="./images/traffic.jpg" alt="Traffic Monitoring">
+                    <img src="images/traffic.jpg" alt="Traffic Monitoring">
                     <div class="card-content">
                         <h3><span class="ja">コンピュータビジョン応用</span><span class="zh">计算机视觉应用</span></h3>
                         <p><span class="ja">画像処理による交通監査、動画像における移動物体の自動検知と追跡。</span><span class="zh">图像处理交通监控、监控视频中的移动物体自动检测与追踪系统。</span></p>
@@ -274,7 +286,7 @@
                 </div>
 
                 <div class="research-card">
-                    <img src="./images/hololens.jpg" alt="HoloLens VR">
+                    <img src="images/hololens.jpg" alt="HoloLens VR">
                     <div class="card-content">
                         <h3><span class="ja">CG処理系, MR/VR</span><span class="zh">CG处理系, MR/VR</span></h3>
                         <p><span class="ja">ホロレンズ (HoloLens 2) による火災避難誘導・防災訓練システムの開発。</span><span class="zh">使用 HoloLens 2 建立火灾避难引导与沉浸式防灾训练系统。</span></p>
@@ -282,7 +294,7 @@
                 </div>
                 
                 <div class="research-card">
-                    <img src="./images/watermark.jpg" alt="Watermark">
+                    <img src="images/watermark.jpg" alt="Watermark">
                     <div class="card-content">
                         <h3><span class="ja">電子透かし処理系</span><span class="zh">电子水印处理系</span></h3>
                         <p><span class="ja">ウェーブレット変換による画像の電子透かし、QRコード融合セキュリティ。</span><span class="zh">基于小波变换的图像电子水印，以及二维码防伪融合技术。</span></p>
@@ -329,11 +341,82 @@
             </ul>
         </section>
 
+        <!-- 研究リンク集：研究資料コレクション -->
+        <section id="links">
+            <h2><span class="ja">研究リンク集</span><span class="zh">研究资料集</span></h2>
+            <p><span class="ja">研究に役立つ論文・学会・講義などの資料を、ここに集めています。随時追加していきます。</span><span class="zh">这里集中收集对研究有用的期刊、学会、讲义等资料，并会随时补充。</span></p>
+            <div class="link-grid">
+                <div class="link-cat">
+                    <h3><span class="ja">主要期刊</span><span class="zh">主要期刊</span></h3>
+                    <ul>
+                        <li><a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=42" target="_blank" rel="noopener">IEEE Transactions on Medical Imaging</a></li>
+                        <li><a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=34" target="_blank" rel="noopener">IEEE Transactions on Pattern Analysis and Machine Intelligence</a></li>
+                        <li><a href="https://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=83" target="_blank" rel="noopener">IEEE Transactions on Image Processing</a></li>
+                        <li>IEEE Transactions on Computational Imaging</li>
+                        <li>IEEE Transactions on Big Data</li>
+                        <li>IEEE Transactions on Cloud Computing</li>
+                        <li>IEEE Transactions on Fuzzy Systems</li>
+                        <li>IEEE Transactions on Geoscience and Remote Sensing</li>
+                        <li>IEEE Transactions on Knowledge and Data Engineering</li>
+                        <li>IEEE Transactions on Multimedia</li>
+                        <li>IEEE Transactions on Visualization and Computer Graphics</li>
+                        <li><a href="https://dl.acm.org/loi/tog" target="_blank" rel="noopener">ACM Transactions on Graphics</a></li>
+                        <li><a href="https://opg.optica.org/josaa/home.cfm" target="_blank" rel="noopener">Journal of the Optical Society of America A</a></li>
+                        <li>International Journal of Image, Graphics and Signal Processing</li>
+                        <li>International Journal of Pattern Recognition and Artificial Intelligence</li>
+                        <li><a href="https://www.jstage.jst.go.jp/browse/mrms" target="_blank" rel="noopener">Magnetic Resonance in Medical Sciences</a></li>
+                    </ul>
+                    <p class="link-note"><span class="ja">リンクのない誌名は、元の資料にURLがなかったものです。</span><span class="zh">无链接的刊名，是原资料中未附 URL 者。</span></p>
+                </div>
+                <div class="link-cat">
+                    <h3><span class="ja">学会・会議</span><span class="zh">学会・会议</span></h3>
+                    <ul>
+                        <li><a href="https://dl.acm.org/loi/siggraph" target="_blank" rel="noopener">ACM SIGGRAPH Computer Graphics</a></li>
+                        <li><a href="https://dl.acm.org/sig/sigai" target="_blank" rel="noopener">SIGAI — Special Interest Group on Artificial Intelligence</a></li>
+                        <li><a href="https://dl.acm.org/sig/sigmm" target="_blank" rel="noopener">SIGMM — Special Interest Group on Multimedia Systems</a></li>
+                        <li><a href="https://ieeexplore.ieee.org/xpl/conhome/1609/proceeding" target="_blank" rel="noopener">IEE Colloquium on Medical Imaging: Image Processing and Analysis</a></li>
+                        <li><a href="https://spie.org/conferences-and-exhibitions/medical-imaging#_=_" target="_blank" rel="noopener">SPIE Medical Imaging</a></li>
+                    </ul>
+                </div>
+                <div class="link-cat">
+                    <h3><span class="ja">講義・チュートリアル</span><span class="zh">讲义・教程</span></h3>
+                    <ul>
+                        <li><a href="http://videolectures.net/" target="_blank" rel="noopener">VideoLectures.NET</a></li>
+                        <li>Support Vector Machines — VideoLectures.NET</li>
+                        <li>Computer Science 101 — Stanford University (Coursera)</li>
+                        <li>Computing for Data Analysis — Johns Hopkins University (Coursera)</li>
+                        <li>Machine Learning (Coursera)</li>
+                        <li><a href="https://www.coursera.org/specializations/machine-learning" target="_blank" rel="noopener">Machine Learning — University of Washington (Coursera)</a></li>
+                        <li>Reasoning, Data Analysis, and Writing Certificate</li>
+                    </ul>
+                    <p class="link-note"><span class="ja">リンクのない講義名は、元の資料にURLがなかったものです。</span><span class="zh">无链接的讲义名，是原资料中未附 URL 者。</span></p>
+                </div>
+                <div class="link-cat">
+                    <h3><span class="ja">医療画像・研究グループ</span><span class="zh">医疗图像・研究组</span></h3>
+                    <ul>
+                        <li>Medical Image Processing</li>
+                        <li><span class="ja">コーネル大学 VIA（Vision and Image Analysis）研究グループ</span><span class="zh">康奈尔大学计算机视觉和图像分析研究组 VIA</span></li>
+                    </ul>
+                    <p class="link-note"><span class="ja">関連：Magnetic Resonance in Medical Sciences（主要期刊）、SPIE Medical Imaging（学会・会議）。</span><span class="zh">相关：Magnetic Resonance in Medical Sciences（主要期刊）、SPIE Medical Imaging（学会・会议）。</span></p>
+                </div>
+                <div class="link-cat">
+                    <h3><span class="ja">その他資料</span><span class="zh">其他资料</span></h3>
+                    <ul>
+                        <li><a href="https://dl.acm.org/journals" target="_blank" rel="noopener">ACM Digital Library — Journals</a></li>
+                        <li><a href="https://dl.acm.org/profile/81100205908/publications?Role=author" target="_blank" rel="noopener">ACM Digital Library — Author Profile</a></li>
+                        <li><a href="https://mp.weixin.qq.com/s?__biz=MzI2OTAxNTg2OQ==&amp;mid=209336600&amp;idx=1&amp;sn=4e5080596c722d83c4ed3204033e6f76&amp;scene=21#wechat_redirect" target="_blank" rel="noopener">机器视觉和图像处理方面資源</a></li>
+                        <li><a href="https://researchmap.jp/read0180192" target="_blank" rel="noopener">researchmap（千代原善俊）</a></li>
+                        <li><a href="https://dblp.org/pid/28/7230.html" target="_blank" rel="noopener">DBLP（Shanjun Zhang）</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
     </div>
 
     <footer>
         <div class="footer-content">
-            <img src="./images/clark.jpg" alt="Boys be ambitious">
+            <img src="images/clark.jpg" alt="Boys be ambitious">
             <div>
                 <p>Boys, be ambitious</p>
                 <p>&copy; 2026 <span class="ja">張研究室 (千代原研究室). All Rights Reserved.</span><span class="zh">张研究室 (千代原研究室). 保留所有权利。</span></p>
