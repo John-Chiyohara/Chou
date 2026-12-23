@@ -122,11 +122,11 @@
         footer { background-color: var(--primary-color); color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
     
         /* リンク集（研究資料コレクション） */
-        .link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin-top: 1.2rem; }
+        .link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin-top: 1.2rem; align-items: start; }
         .link-cat { background: #f9fbfb; border: 1px solid #e3eaea; border-radius: 10px; padding: 1.1rem 1.2rem; }
         .link-cat h3 { color: var(--primary-color); margin: 0 0 0.6rem; font-size: 1.05rem; border-bottom: 2px solid var(--secondary-color); padding-bottom: 0.35rem; }
-        .link-cat ul { margin: 0; padding-left: 1.1rem; }
-        .link-cat li { margin: 0.35rem 0; }
+        .link-cat ul { margin: 0; padding-left: 1.2rem; list-style: disc outside; text-align: left; }
+        .link-cat li { margin: 0.35rem 0; padding-left: 0.15rem; line-height: 1.5; overflow-wrap: anywhere; }
         .link-cat a { color: var(--primary-color); text-decoration: none; }
         .link-cat a:hover { color: var(--secondary-color); text-decoration: underline; }
         .link-slot { color: #888; font-size: 0.92rem; }
@@ -383,19 +383,19 @@
                     <ul>
                         <li><a href="http://videolectures.net/" target="_blank" rel="noopener">VideoLectures.NET</a></li>
                         <li>Support Vector Machines — VideoLectures.NET</li>
-                        <li>Computer Science 101 — Stanford University (Coursera)</li>
+                        <li><a href="https://online.stanford.edu/courses/soe-ycscs101-computer-science-101" target="_blank" rel="noopener">Computer Science 101 — Stanford University (Stanford Online)</a></li>
                         <li>Computing for Data Analysis — Johns Hopkins University (Coursera)</li>
-                        <li>Machine Learning (Coursera)</li>
+                        <li><a href="https://www.coursera.org/learn/machine-learning" target="_blank" rel="noopener">Machine Learning (Coursera)</a></li>
                         <li><a href="https://www.coursera.org/specializations/machine-learning" target="_blank" rel="noopener">Machine Learning — University of Washington (Coursera)</a></li>
                         <li>Reasoning, Data Analysis, and Writing Certificate</li>
                     </ul>
-                    <p class="link-note"><span class="ja">リンクのない講義名は、元の資料にURLがなかったものです。</span><span class="zh">无链接的讲义名，是原资料中未附 URL 者。</span></p>
+                    <p class="link-note"><span class="ja">リンクのない講義は、現在は開講されていない旧講義です。</span><span class="zh">无链接的讲义为目前已停开的旧讲义。</span></p>
                 </div>
                 <div class="link-cat">
                     <h3><span class="ja">医療画像・研究グループ</span><span class="zh">医疗图像・研究组</span></h3>
                     <ul>
                         <li>Medical Image Processing</li>
-                        <li><span class="ja">コーネル大学 VIA（Vision and Image Analysis）研究グループ</span><span class="zh">康奈尔大学计算机视觉和图像分析研究组 VIA</span></li>
+                        <li><a href="https://www.via.cornell.edu/" target="_blank" rel="noopener"><span class="ja">コーネル大学 VIA（Vision and Image Analysis）研究グループ</span><span class="zh">康奈尔大学计算机视觉和图像分析研究组 VIA</span></a></li>
                     </ul>
                     <p class="link-note"><span class="ja">関連：Magnetic Resonance in Medical Sciences（主要期刊）、SPIE Medical Imaging（学会・会議）。</span><span class="zh">相关：Magnetic Resonance in Medical Sciences（主要期刊）、SPIE Medical Imaging（学会・会议）。</span></p>
                 </div>
@@ -405,9 +405,9 @@
                         <li><a href="https://dl.acm.org/journals" target="_blank" rel="noopener">ACM Digital Library — Journals</a></li>
                         <li><a href="https://dl.acm.org/profile/81100205908/publications?Role=author" target="_blank" rel="noopener">ACM Digital Library — Author Profile</a></li>
                         <li><a href="https://mp.weixin.qq.com/s?__biz=MzI2OTAxNTg2OQ==&amp;mid=209336600&amp;idx=1&amp;sn=4e5080596c722d83c4ed3204033e6f76&amp;scene=21#wechat_redirect" target="_blank" rel="noopener">机器视觉和图像处理方面資源</a></li>
-                        <li><a href="https://researchmap.jp/read0180192" target="_blank" rel="noopener">researchmap（千代原善俊）</a></li>
-                        <li><a href="https://dblp.org/pid/28/7230.html" target="_blank" rel="noopener">DBLP（Shanjun Zhang）</a></li>
-                        <li><a href="https://professors.jp.net/" target="_blank" rel="noopener">professors.jp.net</a></li>
+                        <li><a href="https://researchmap.jp/read0180192" target="_blank" rel="noopener">researchmap（千代原）</a></li>
+                        <li><a href="https://dblp.org/pid/28/7230.html" target="_blank" rel="noopener">DBLP (Zhang)</a></li>
+                        <li><a href="https://professors.jp.net/" target="_blank" rel="noopener">Professors Japan</a></li>
                     </ul>
                 </div>
             </div>
