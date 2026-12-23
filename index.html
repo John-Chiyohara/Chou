@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>张研究室(千代原研究室) - Computer Vision and Image Processing</title>
+    <meta name="description" content="神奈川大学 情報学部 計算機科学科 千代原研究室（張研究室）。コンピュータビジョン、医用画像処理、高齢者見守り・視覚智能、VR/MR、電子透かしなどの研究を紹介します。">
+    <link rel="canonical" href="https://john-chiyohara.github.io/Chou/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="千代原研究室（張研究室）- Computer Vision and Image Processing">
+    <meta property="og:description" content="神奈川大学 情報学部 計算機科学科 千代原研究室。コンピュータビジョンと視覚智能で、高齢社会の照護と人間の視覚活動を支援します。">
+    <meta property="og:url" content="https://john-chiyohara.github.io/Chou/">
+    <meta property="og:image" content="https://john-chiyohara.github.io/Chou/images/header-bg.jpg">
     <style>
         :root {
             --primary-color: #2c3e50;
@@ -137,6 +144,7 @@
         <!-- 新增教授简介锚点 -->
         <a href="#professor"><span class="ja">指導教員紹介</span><span class="zh">教授简介</span></a>
         <a href="#research"><span class="ja">研究関係</span><span class="zh">研究领域</span></a>
+        <a href="#publications"><span class="ja">代表論文</span><span class="zh">代表论文</span></a>
         <a href="#education"><span class="ja">授業関係</span><span class="zh">课程相关</span></a>
         <a href="#faq"><span class="ja">Q&A</span><span class="zh">Q&A</span></a>
     </nav>
@@ -146,6 +154,10 @@
         <!-- 第一版块：研究室简介与哲学 -->
         <section id="about">
             <h2><span class="ja">最新情報 & 研究のアプローチ</span><span class="zh">最新动态 & 研究方法</span></h2>
+            <ul>
+                <li><strong>2026-12-19</strong> <span class="ja">日本華僑華人博士協会30周年年会にて主旨講演「『見る』から『理解する』へ：視覚智能が高齢社会のケアを再定義する」を行いました。</span><span class="zh">在日本华侨华人博士协会30周年年会作主旨演讲《从“看见”到“看懂”：视觉智能重新定义高龄社会的照护》。</span></li>
+                <li><strong>2025-06</strong> <span class="ja">共著論文 Holmes-VAU が CVPR 2025、GlanceVAD が ICME 2025 に採択されました。</span><span class="zh">合作论文 Holmes-VAU 被 CVPR 2025、GlanceVAD 被 ICME 2025 录用。</span></li>
+            </ul>
             <p>
                 <span class="ja">人間の視覚認識のメカニズムに基づき、コンピュータビジョンの手法を用いて、人間の視覚認識活動を補助し、支援するアプリケーションを作成します。</span>
                 <span class="zh">基于人类视觉识别机制，利用计算机视觉技术，开发辅助人类视觉活动的应用程序。</span>
@@ -212,6 +224,14 @@
         <section id="research">
             <h2><span class="ja">研究関係 (Research Areas)</span><span class="zh">研究领域 (Research Areas)</span></h2>
             <div class="research-grid">
+                <div class="research-card">
+                    <img src="./images/robot-dog.jpg" alt="AI Elderly Care">
+                    <div class="card-content">
+                        <h3><span class="ja">高齢者見守り・視覚智能</span><span class="zh">高龄者守护・视觉智能</span></h3>
+                        <p><span class="ja">「見る」から「理解する」へ。個人の平常を学ぶ視覚智能で、転倒検知にとどまらず、高齢者の自立と尊厳を支える見守りを研究します。映像は宅内で処理し、要約のみを共有します。</span><span class="zh">从“看见”到“看懂”。以学习个人平常状态的视觉智能，不止于跌倒检测，守护高龄者的自立与尊严；视频在宅内处理，只共享摘要。</span></p>
+                    </div>
+                </div>
+
                 
                 <div class="research-card">
                     <img src="./images/eye-tracking.jpg" alt="Eye Tracking">
@@ -262,6 +282,22 @@
                 </div>
 
             </div>
+        </section>
+
+        <section id="publications">
+            <h2><span class="ja">代表論文 (Selected Publications)</span><span class="zh">代表论文 (Selected Publications)</span></h2>
+            <ol>
+                <li>Huaxin Zhang, Xiaohao Xu, Xiang Wang, Jialong Zuo, Xiaonan Huang, Changxin Gao, Shanjun Zhang, Li Yu, Nong Sang. Holmes-VAU: Towards Long-term Video Anomaly Understanding at Any Granularity. <em>IEEE/CVF CVPR 2025</em>, Nashville, TN, USA, 2025.</li>
+                <li>Huaxin Zhang, Xiang Wang, Xiaohao Xu, Xiaonan Huang, Changxin Gao, Yuehuan Wang, Shanjun Zhang, Nong Sang. GlanceVAD: Exploring Glance Supervision for Label-efficient Video Anomaly Detection. <em>IEEE ICME 2025</em>, Nantes, France, 2025.</li>
+                <li>Jun Sang, Xiaowen Chen, Wenhui Gong, Sergey Gorbachev, Shanjun Zhang. LPCLNet: Leveraging local pixel-wise contrastive learning for image tampering localization. <em>Information Sciences</em>, vol. 740, Article 123205, 2026.</li>
+                <li>Haoren Xiong, Jun Sang, Sergey Gorbachev, Shanjun Zhang, Fei Long, Hang Hu. CrossVesselNet: A one-shot retinal vessel segmentation Net. <em>Biomedical Signal Processing and Control</em>, vol. 113, Part B, Article 108857, 2026.</li>
+                <li>Jialin Wang, Jun Sang, Shanjun Zhang. Structure-Aware Neural Modeling of Circle of Willis Vessels from Non-Contrast MRA Data. <em>17th International Conference on Graphics and Image Processing</em>, 2025.</li>
+                <li>Zikang Wang, Shanjun Zhang. Development of a roadway crack detection system tailored for specific environments. <em>Proc. SPIE 13225, IVPAI 2024</em>, 132250U, 2024.</li>
+                <li>Zijian Wang, Shanjun Zhang. Animation style background production based on GAN. <em>Proc. SPIE 13225, IVPAI 2024</em>, 132250T, 2024.</li>
+            </ol>
+            <p><span class="ja">全業績：</span><span class="zh">全部业绩：</span>
+            <a href="https://researchmap.jp/read0180192" target="_blank">researchmap</a> /
+            <a href="https://dblp.org/pid/28/7230.html" target="_blank">DBLP</a></p>
         </section>
 
         <!-- 第四版块：课程与毕业要求 -->
